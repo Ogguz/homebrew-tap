@@ -5,21 +5,21 @@
 class Gitraft < Formula
   desc "Migrate a git repository between hosts with full history, LFS, and submodule warnings"
   homepage "https://github.com/Ogguz/gitraft"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Ogguz/gitraft/releases/download/v1.0.0/gitraft_1.0.0_darwin_amd64.tar.gz"
-      sha256 "0b1f6d9ef4596186f7cff100daf7c22255659c937b66ca40273b702381533d73"
+      url "https://github.com/Ogguz/gitraft/releases/download/v1.1.0/gitraft_1.1.0_darwin_amd64.tar.gz"
+      sha256 "1996bf99cc7c2fb0f6d0699bfec0e648283eb3b75fc3ca386623acde436b8798"
 
       define_method(:install) do
         bin.install "gitraft"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Ogguz/gitraft/releases/download/v1.0.0/gitraft_1.0.0_darwin_arm64.tar.gz"
-      sha256 "5c65b74d84154862c8ff82edd62aeaef947dc06116dd39f8e5ee8909f2245222"
+      url "https://github.com/Ogguz/gitraft/releases/download/v1.1.0/gitraft_1.1.0_darwin_arm64.tar.gz"
+      sha256 "66c05afe516459982bfd5a799ab45f1b61dc511f270f24562d79b4f93e76b022"
 
       define_method(:install) do
         bin.install "gitraft"
@@ -29,15 +29,15 @@ class Gitraft < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ogguz/gitraft/releases/download/v1.0.0/gitraft_1.0.0_linux_amd64.tar.gz"
-      sha256 "c4c463e561c181fdec4620e4406f0a6e267b1909150f39e62996b9a122fd1ea4"
+      url "https://github.com/Ogguz/gitraft/releases/download/v1.1.0/gitraft_1.1.0_linux_amd64.tar.gz"
+      sha256 "e1f9f018ae96ffd00bef592cd5c78690f2eaddb9d0177f8456c7152580a40fff"
       define_method(:install) do
         bin.install "gitraft"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ogguz/gitraft/releases/download/v1.0.0/gitraft_1.0.0_linux_arm64.tar.gz"
-      sha256 "a35f4ff8181c25c8f02cfc05b55084c984cfd3170e65cd251f4709d94a811fde"
+      url "https://github.com/Ogguz/gitraft/releases/download/v1.1.0/gitraft_1.1.0_linux_arm64.tar.gz"
+      sha256 "b0f8626170c3e91b511a9846f29349ab45a11f3e110fdc9ca4690d8ec8d20bdf"
       define_method(:install) do
         bin.install "gitraft"
       end
